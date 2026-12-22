@@ -1,0 +1,14 @@
+
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.env
+
+data/uploads/*
+data/processed/*
+data/vectorstore/*
+data/vectorstore_backup/
+
+!data/uploads/.gitkeep
+!data/processed/.gitkeep

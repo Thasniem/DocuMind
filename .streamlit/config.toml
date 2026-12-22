@@ -1,0 +1,28 @@
+[theme]
+base = "light"
+primaryColor = "#3976A8"
+backgroundColor = "#F2F9FF"
+secondaryBackgroundColor = "#E8F4FC"
+textColor = "#203247"
+font = "sans-serif"
+baseRadius = "large"
+buttonRadius = "large"
+showSidebarBorder = true
+borderColor = "#C8E0F2"
+blueColor = "#4B88B6"
+blueBackgroundColor = "#E1F2FF"
+greenColor = "#3A8062"
+greenBackgroundColor = "#E4F4EB"
+orangeColor = "#A66D25"
+orangeBackgroundColor = "#FFF0D6"
+redColor = "#A44F59"
+redBackgroundColor = "#FCEAEC"
+violetColor = "#6E5B9C"
+violetBackgroundColor = "#F0EAFE"
+
+[theme.sidebar]
+backgroundColor = "#EAF5FF"
+secondaryBackgroundColor = "#DDEEFF"
+textColor = "#203247"
+primaryColor = "#3976A8"
+borderColor = "#C8E0F2"
